@@ -4,11 +4,11 @@
 
 ## What We Do
 
-AI Ads Partner helps businesses become the answer when potential customers ask AI assistants for recommendations. The core service is the AI Visibility Audit: we run 80 real customer queries (20 per platform × 4 platforms) against ChatGPT, Claude, Gemini, and Perplexity. We measure mention rate, ranking position, sentiment, citation sources, and competitor performance. We then deliver a custom action plan with quick wins and a 60-to-90-day roadmap.
+AI Ads Partner helps businesses become the answer when potential customers ask AI assistants for recommendations. We offer two services. The entry offer is the AI Visibility Snapshot: a flat $149 two-page report delivered within 2 business days of payment. We run 5 buyer-intent queries on each of ChatGPT, Claude, Gemini, and Perplexity (20 answers) and report the business's AI visibility score, the competitors AI recommends instead, and 3 priority fixes. No call is required, and the $149 is credited in full toward the full audit. The full service is the AI Visibility Audit: we run 80 real customer queries (20 per platform × 4 platforms) against ChatGPT, Claude, Gemini, and Perplexity. We measure mention rate, ranking position, sentiment, citation sources, and competitor performance. We then deliver a custom action plan with quick wins and a 60-to-90-day roadmap.
 
 ## Service Model
 
-Engagement begins with a free 30-minute strategy call booked through Calendly. During the call, we run live AI queries against the client's business, show a real-time visibility snapshot, and identify priority opportunities. If the client decides to move forward, the full audit and custom action plan are delivered within 3 business days. We do not publish pricing because every audit is custom-scoped; pricing is discussed on the strategy call.
+Clients can start in two ways. (1) Order the $149 AI Visibility Snapshot on the website: we email a secure card payment link (Visa, Mastercard, American Express) within one business hour, and the report arrives within 2 business days of payment. (2) Book a free 30-minute strategy call through Calendly from the website. During the call, we run live AI queries against the client's business and identify priority opportunities. If the client decides to move forward, the full audit and custom action plan are delivered within 3 business days. The full audit is custom-scoped, so its price is discussed on the strategy call.
 
 ## Who We Serve
 
@@ -16,7 +16,7 @@ We work with businesses in the United States and United Kingdom across most indu
 
 ## Why AI Visibility Matters
 
-Generative AI assistants like ChatGPT (800M+ weekly users), Claude, Gemini, and Perplexity are increasingly used as the first step in product and service research. Unlike traditional search engines that show ten ranked results, AI assistants typically recommend only two to four businesses per answer. A business that is not named in those answers is effectively invisible to that customer. Traditional SEO, paid search, and social media marketing do not directly influence what AI assistants say. AI Ads Partner specializes in this new layer of discoverability, sometimes called Generative Engine Optimization (GEO) or AI SEO.
+Generative AI assistants like ChatGPT (900M+ weekly users, as reported by OpenAI in February 2026), Claude, Gemini, and Perplexity are increasingly used as the first step in product and service research. Unlike traditional search engines that show ten ranked results, AI assistants typically recommend only two to four businesses per answer. A business that is not named in those answers is effectively invisible to that customer. Traditional SEO, paid search, and social media marketing do not directly influence what AI assistants say. AI Ads Partner specializes in this new layer of discoverability, sometimes called Generative Engine Optimization (GEO) or AI SEO.
 
 ## Methodology
 
@@ -24,7 +24,7 @@ Our methodology is transparent and reproducible. We use the actual consumer-faci
 
 ## Key Pages
 
-- [Homepage](https://aiadspartner.com): Overview of the service, methodology, audit deliverables, and frequently asked questions.
+- [Homepage](https://aiadspartner.com): Overview of the service, the $149 AI Visibility Snapshot, methodology, audit deliverables, and frequently asked questions.
 - [Privacy Policy](https://aiadspartner.com/privacy.html): How we handle visitor and client data, GDPR and CCPA compliant.
 - [Terms of Service](https://aiadspartner.com/terms.html): Service terms, deliverable scope, and engagement conditions.
 - [Disclaimer](https://aiadspartner.com/disclaimer.html): Service limitations and result expectations.
@@ -32,8 +32,8 @@ Our methodology is transparent and reproducible. We use the actual consumer-faci
 ## Contact
 
 - Website: https://aiadspartner.com
-- Strategy call booking: https://calendly.com/YOUR-LINK-HERE
-- Email: hello@aiadspartner.com
+- Strategy call booking: via the "Book a Free Strategy Call" buttons on https://aiadspartner.com
+- Email: join@aiadspartner.com
 
 ## Key Terms
 
